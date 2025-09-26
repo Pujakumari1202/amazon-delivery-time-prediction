@@ -1,0 +1,25 @@
+# 📦 Requirements for Amazon Delivery Time Prediction Project
+
+# 🔹 Data Handling
+pandas
+numpy
+
+# 🔹 Machine Learning Models
+scikit-learn
+xgboost
+
+# 🔹 Visualization
+matplotlib
+seaborn
+
+# 🔹 Streamlit App
+streamlit
+
+# 🔹 Model Tracking
+mlflow
+
+# 🔹 Distance Calculation (Geospatial)
+geopy
+
+# 🔹 Model Saving & Loading
+joblib
