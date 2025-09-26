@@ -27,14 +27,14 @@ The final output is a **Streamlit web app** where users can enter order details 
 
 ## 📂 Project Structure  
 
-amazon-delivery-time-prediction/
-├── data/ # Dataset (amazon_delivery.csv)
-├── notebooks/ # Jupyter notebooks for EDA & modeling
-├── src/ # Python scripts (cleaning, training, evaluation)
-├── models/ # Saved trained models
-├── app/ # Streamlit app
-├── requirements.txt # Dependencies
-└── README.md # Project documentation
+amazon-delivery-time-prediction/   
+├── data/ # Dataset (amazon_delivery.csv)    
+├── notebooks/ # Jupyter notebooks for EDA & modeling   
+├── src/ # Python scripts (cleaning, training, evaluation)    
+├── models/ # Saved trained models   
+├── app/ # Streamlit app    
+├── requirements.txt # Dependencies    
+└── README.md # Project documentation    
 
 
 
@@ -94,10 +94,16 @@ git clone https://github.com/Pujakumari1202/amazon-delivery-time-prediction
 cd amazon-delivery-time-prediction
 ```
 
+## Create a new virtual environment
+```bash
+conda create -n amazona-delivery python
+cd amazon-delivery
+```
+
 
 Install dependencies:  
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Run the Streamlit app:  
