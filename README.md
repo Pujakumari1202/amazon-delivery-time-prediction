@@ -97,7 +97,7 @@ cd amazon-delivery-time-prediction
 ## Create a new virtual environment
 ```bash
 conda create -n amazona-delivery python
-cd amazon-delivery
+conda activate amazon-delivery
 ```
 
 
